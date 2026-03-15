@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "585901245983",
+    "project_id": "assistant-on-my-pc-84653",
+    "storage_bucket": "assistant-on-my-pc-84653.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585901245983:android:05524a9a58af04e408b72a",
+        "android_client_info": {
+          "package_name": "com.aalok.random_video_chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "585901245983-sg2867bprrfpknnbgf3d8631j9jkfpbu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6Ekt-144FWcihyrI8G3VAS-p0Nws3ybE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "585901245983-sg2867bprrfpknnbgf3d8631j9jkfpbu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
